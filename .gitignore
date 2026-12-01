@@ -1,0 +1,12 @@
+/_build/
+/cover/
+/deps/
+/doc/
+erl_crash.dump
+*.ez
+/tmp/
+.elixir_ls/
+
+# Puzzle inputs are personal - AoC asks not to publish them
+/inputs/*
+!/inputs/.gitkeep
