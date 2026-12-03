@@ -13,12 +13,16 @@ defmodule Aoc.Day02Test do
     IO.puts(Aoc.Day02.part1(Aoc.input(2)))
   end
 
-  # test "part2 example" do
-  #   # replace with the example answer
-  #   assert Aoc.Day02.part2(example(2)) == 0
-  # end
+  describe "part 2" do
+    test "part2 example" do
+      assert Aoc.Day02.part2("rybryb") == 32
+      assert Aoc.Day02.part2("vrvbvg") == 33
+      assert Aoc.Day02.part2("groovyyoyo") == 55
+      assert Aoc.Day02.part2("roygbvroygbvroygbv") == 103
+    end
 
-  # test "part2 input" do
-  #   IO.puts(Aoc.Day02.part2(Aoc.input(2)))
-  # end
+    test "part2 input" do
+      IO.puts(Aoc.Day02.part2(Aoc.input(2)))
+    end
+  end
 end
